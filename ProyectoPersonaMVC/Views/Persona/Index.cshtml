@@ -1,0 +1,21 @@
+﻿
+@{
+    var alumno = ViewBag.Alumno as ProyectoPersonaMVC.Models.Alumno;
+    var empleado = ViewBag.Empleado as ProyectoPersonaMVC.Models.Empleado;
+
+}
+
+
+<div class="card" style="width: 18rem;">
+<h3>Alumno</h3>
+<p>Nombre:@alumno.Nombre</p>
+<p>Edad:@alumno.Edad</p>
+<p>Carnet:@alumno.Carnet</p>
+</div> <br></br>
+
+<div class="card" style="width: 18rem;">
+    <h3>Empleado</h3>
+    <p>Nombre:@empleado.Nombre</p>
+    <p>Edad:@empleado.Edad</p>
+    <p>Puesto:@empleado.Puesto</p>
+</div>
